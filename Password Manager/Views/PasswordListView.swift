@@ -58,10 +58,6 @@ struct PasswordListView: View {
                 AddPasswordView(viewModel: viewModel)
             }
         }
-        onChange(of: scenePhase) {
-                    if scenePhase == .background {
-                        viewModel.clearAllUnlockedPasswords()
-                    }
-                }
+
     }
 }
