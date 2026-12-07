@@ -6,9 +6,37 @@
 	objectVersion = 90;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		B8DC7BF030C708A70010A8A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000100000000;
+			remoteInfo = "Password Manager";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		000000000000000000000120 /* Password Manager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Password Manager.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8DC7BEC30C708A70010A8A5 /* PasswordManagerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PasswordManagerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B8DC7BF730C70F420010A8A5 /* Exceptions for "PasswordManagerTests" folder in "Password Manager" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				video.mp4,
+			);
+			target = 000000000000000100000000 /* Password Manager */;
+		};
+		B8DC7BF830C70F420010A8A5 /* Exceptions for "PasswordManagerTests" folder in "PasswordManagerTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				video.mp4,
+			);
+			target = B8DC7BEB30C708A70010A8A5 /* PasswordManagerTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		000000000000000000000010 /* Password Manager */ = {
@@ -16,10 +44,24 @@
 			path = "Password Manager";
 			sourceTree = "<group>";
 		};
+		B8DC7BED30C708A70010A8A5 /* PasswordManagerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B8DC7BF730C70F420010A8A5 /* Exceptions for "PasswordManagerTests" folder in "Password Manager" target */,
+				B8DC7BF830C70F420010A8A5 /* Exceptions for "PasswordManagerTests" folder in "PasswordManagerTests" target */,
+			);
+			path = PasswordManagerTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		000000000000000130000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		B8DC7BE930C708A70010A8A5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
 			);
@@ -31,6 +73,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000010 /* Password Manager */,
+				B8DC7BED30C708A70010A8A5 /* PasswordManagerTests */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -39,6 +82,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000120 /* Password Manager.app */,
+				B8DC7BEC30C708A70010A8A5 /* PasswordManagerTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -64,6 +108,27 @@
 			productReference = 000000000000000000000120 /* Password Manager.app */;
 			productType = "com.apple.product-type.application";
 		};
+		B8DC7BEB30C708A70010A8A5 /* PasswordManagerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8DC7BF230C708A70010A8A5 /* Build configuration list for PBXNativeTarget "PasswordManagerTests" */;
+			buildPhases = (
+				B8DC7BE830C708A70010A8A5 /* Sources */,
+				B8DC7BE930C708A70010A8A5 /* Frameworks */,
+				B8DC7BEA30C708A70010A8A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B8DC7BF130C708A70010A8A5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B8DC7BED30C708A70010A8A5 /* PasswordManagerTests */,
+			);
+			name = PasswordManagerTests;
+			productName = PasswordManagerTests;
+			productReference = B8DC7BEC30C708A70010A8A5 /* PasswordManagerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -71,11 +136,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
+				LastSwiftUpdateCheck = 2700;
 				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					000000000000000100000000 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					B8DC7BEB30C708A70010A8A5 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 000000000000000100000000;
 					};
 				};
 			};
@@ -94,12 +163,18 @@
 			projectRoot = "";
 			targets = (
 				000000000000000100000000 /* Password Manager */,
+				B8DC7BEB30C708A70010A8A5 /* PasswordManagerTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		000000000000000140000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		B8DC7BEA30C708A70010A8A5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -112,7 +187,20 @@
 			files = (
 			);
 		};
+		B8DC7BE830C708A70010A8A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B8DC7BF130C708A70010A8A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000100000000 /* Password Manager */;
+			targetProxy = B8DC7BF030C708A70010A8A5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		000000000000000011000000 /* Debug configuration for PBXProject "Password Manager" */ = {
@@ -266,6 +354,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
@@ -303,6 +392,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MARKETING_VERSION = 1.0;
@@ -318,6 +408,49 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
+			};
+			name = Release;
+		};
+		B8DC7BF330C708A70010A8A5 /* Debug configuration for PBXNativeTarget "PasswordManagerTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.passwordmanager.PasswordManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Password Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Password Manager";
+			};
+			name = Debug;
+		};
+		B8DC7BF430C708A70010A8A5 /* Release configuration for PBXNativeTarget "PasswordManagerTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.passwordmanager.PasswordManagerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Password Manager.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Password Manager";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -337,6 +470,14 @@
 			buildConfigurations = (
 				000000000000000111000000 /* Debug configuration for PBXNativeTarget "Password Manager" */,
 				000000000000000112000000 /* Release configuration for PBXNativeTarget "Password Manager" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		B8DC7BF230C708A70010A8A5 /* Build configuration list for PBXNativeTarget "PasswordManagerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8DC7BF330C708A70010A8A5 /* Debug configuration for PBXNativeTarget "PasswordManagerTests" */,
+				B8DC7BF430C708A70010A8A5 /* Release configuration for PBXNativeTarget "PasswordManagerTests" */,
 			);
 			defaultConfigurationName = Release;
 		};
