@@ -7,6 +7,7 @@
 import SwiftUI
 
 struct PasswordListView: View {
+    @Environment(\.scenePhase) private var scenePhase
     @State private var viewModel = PasswordVaultViewModel()
     @State private var isPresentingAddSheet = false
 
@@ -57,5 +58,10 @@ struct PasswordListView: View {
                 AddPasswordView(viewModel: viewModel)
             }
         }
+        onChange(of: scenePhase) {
+                    if scenePhase == .background {
+                        viewModel.clearAllUnlockedPasswords()
+                    }
+                }
     }
 }

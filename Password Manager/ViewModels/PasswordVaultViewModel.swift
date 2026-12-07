@@ -156,4 +156,9 @@ final class PasswordVaultViewModel {
         }
         userDefaults.set(encoded, forKey: Self.metadataStorageKey)
     }
+    
+    func clearAllUnlockedPasswords(){
+        unlockedPasswords.removeAll()
+        errorMessage = nil
+    }
 }

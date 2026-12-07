@@ -1,10 +1,10 @@
 import SwiftUI
 
-@main struct PasswordVaultApp: App {
+@main
+struct PasswordVaultApp: App {
     var body: some Scene {
         WindowGroup {
             PasswordListView()
         }
     }
 }
-
