@@ -19,6 +19,7 @@ struct PasswordManagerTests {
     }
 
     @Test("Rejects empty title and empty password")
+    @MainActor
     func validateInvalidInput() {
         #expect(throws: PasswordItem.ValidationError.emptyTitle) {
             try PasswordItem.validateInput(title: "   ", password: "secret")
@@ -29,6 +30,7 @@ struct PasswordManagerTests {
     }
 
     @Test("Maps OSStatus codes accurately")
+    @MainActor
     func mapOSStatusCodes() {
         #expect(KeychainStoreError.map(status: errSecDuplicateItem) == .duplicateItem)
         #expect(KeychainStoreError.map(status: errSecItemNotFound, isReadWithBiometrics: false) == .itemNotFound)
@@ -38,6 +40,7 @@ struct PasswordManagerTests {
     }
 
     @Test("Generates deterministic unique account keys")
+    @MainActor
     func uniqueAccountKeyGeneration() {
         let id1 = UUID()
         let id2 = UUID()
